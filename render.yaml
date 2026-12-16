@@ -1,0 +1,7 @@
+# Деплой на Render.com (Blueprint): New + -> Blueprint -> выбрать репозиторий.
+services:
+  - type: web
+    name: expim-analytics
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health

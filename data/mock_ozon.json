@@ -1,0 +1,43 @@
+{
+  "_comment": "Имитация ответа Ozon Seller API /v3/finance/transaction/list (упрощённая структура). Суммы в рублях, расходы отрицательные, как в API.",
+  "result": {
+    "operations": [
+      {
+        "operation_id": 900000001,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_date": "2026-12-05 12:10:00",
+        "posting": {"posting_number": "0123456789-0001-1"},
+        "items": [{"sku": 1489327501, "name": "Товар А", "quantity": 2}],
+        "accruals_for_sale": 3000,
+        "sale_commission": -300,
+        "services": [{"name": "MarketplaceServiceItemDirectFlowLogistic", "price": -100}]
+      },
+      {
+        "operation_id": 900000002,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_date": "2026-12-07 15:40:00",
+        "posting": {"posting_number": "0123456789-0002-1"},
+        "items": [{"sku": 1489327777, "name": "Товар Б", "quantity": 2}],
+        "accruals_for_sale": 2400,
+        "sale_commission": -240,
+        "services": [{"name": "MarketplaceServiceItemDirectFlowLogistic", "price": -120}]
+      },
+      {
+        "operation_id": 900000003,
+        "operation_type": "OperationMarketplacePromotion",
+        "operation_date": "2026-12-05 23:59:00",
+        "posting": {"posting_number": "0123456789-0001-1"},
+        "items": [{"sku": 1489327501, "name": "Товар А"}],
+        "amount": -150
+      },
+      {
+        "operation_id": 900000004,
+        "operation_type": "OperationMarketplacePromotion",
+        "operation_date": "2026-12-07 23:59:00",
+        "posting": {"posting_number": "0123456789-0002-1"},
+        "items": [{"sku": 1489327777, "name": "Товар Б"}],
+        "amount": -80
+      }
+    ]
+  }
+}

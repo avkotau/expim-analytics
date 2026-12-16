@@ -1,0 +1,21 @@
+{
+  "_comment": "Имитация ответа WB Statistics API /api/v5/supplier/reportDetailByPeriod (упрощённо) + отдельная выгрузка рекламы. Суммы в рублях.",
+  "report": [
+    {
+      "rrd_id": 7000000001,
+      "srid": "wb-srid-6b1f0c7e",
+      "doc_type_name": "Продажа",
+      "supplier_oper_name": "Продажа",
+      "sale_dt": "2026-12-06T09:30:00",
+      "nm_id": 212345678,
+      "sa_name": "A-001",
+      "quantity": 1,
+      "retail_price_withdisc_rub": 1500,
+      "ppvz_sales_commission": 150,
+      "delivery_rub": 50
+    }
+  ],
+  "advertising": [
+    {"adv_id": "wb-adv-31001", "date": "2026-12-06", "nm_id": 212345678, "srid": "wb-srid-6b1f0c7e", "sum": 100}
+  ]
+}
